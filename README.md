@@ -12,3 +12,6 @@ Romaïssa Benkrama
 
 ## Licence
 MIT
+
+## Méthode 
+Le taux de croissance est calculer sur la phase exponentielle 
